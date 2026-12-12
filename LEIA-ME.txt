@@ -1,0 +1,23 @@
+SITE STOK D'ÁGUA
+=================
+
+Arquivos:
+- index.html: página inicial
+- sobre.html: página institucional Sobre
+- politica-privacidade.html: política de privacidade
+- termos-de-uso.html: termos de uso
+- assets/style.css: estilos personalizados
+- assets/*.jpg: imagens fornecidas
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra index.html no navegador.
+3. Para publicar, envie a pasta inteira mantendo a estrutura de arquivos para sua hospedagem.
+
+Observações importantes antes de anunciar no Google Ads:
+- Revise os textos jurídicos com responsável jurídico/privacidade. A política deve refletir exatamente as ferramentas e práticas reais do site.
+- Confirme os dados cadastrais, telefone, e-mail e endereço.
+- Verifique se as imagens enviadas têm autorização de uso comercial.
+- Este modelo não inclui formulário, checkout, pixels, Analytics ou tags de conversão. Se instalar ferramentas de publicidade/medição, atualize a política e configure consentimento quando necessário.
+- Bootstrap, Bootstrap Icons e fontes Google são carregados de CDNs externas; a aparência completa depende de conexão com a internet.
+- As imagens são ilustrativas e não afirmam que a instalação retratada pertence à empresa.
